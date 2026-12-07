@@ -1,0 +1,27 @@
+Widefold end-user license
+Copyright © 2026 ilmojensankari. All rights reserved.
+
+Use of the app
+
+You may install and run the compiled Widefold app free of charge for personal
+photography. Photographers and photography studios may also use the app to
+create finished panoramas for paid work. You may publish, deliver, license
+and sell those images without paying a royalty to ilmojensankari.
+
+You keep your rights in your photographs and finished panoramas. You are
+responsible for having the rights needed to use your source photographs.
+
+Commercial products
+
+You need prior written permission from ilmojensankari to sell or commercially
+redistribute Widefold, or to bundle or integrate the app, its stitching helper
+or any other proprietary part of Widefold into a commercial product. This
+applies even when Widefold is supplied as a free extra.
+
+Scope
+
+This license covers the compiled Widefold software. The author reserves all
+rights in Widefold that are not expressly granted here. Third-party components
+are governed by their own licenses, included in the app's Licenses folder.
+
+Widefold is provided as is. Your rights under mandatory law are preserved.

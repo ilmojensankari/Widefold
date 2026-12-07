@@ -1,0 +1,14 @@
+# Release notes
+
+## 0.19.6 (7 December 2026)
+
+First public release for Mac.
+
+- Stitch overlapping DSLR and phone photos into horizontal sweeps or full
+  spheres. Automatic can work from the images or use a compatible sensor log.
+- Open dual-fisheye stills and HDR brackets from supported Ricoh and Insta360
+  cameras, or explore a panorama stitched in a Nikon KeyMission 360.
+- Inspect joins in the preview, level a full sphere with Auto Straighten and
+  choose the midpoint before exporting.
+- Save JPEG and 16-bit TIFF panoramas. HDR captures can also be exported as
+  OpenEXR, 32-bit TIFF or a gain-map JPEG on supported versions of macOS.
