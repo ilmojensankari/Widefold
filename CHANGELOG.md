@@ -2,12 +2,7 @@
 
 ## 0.22 (8 December 2026)
 
-- **Automatic** and **Sphere** can use matching star patterns when the usual
-  alignment can’t connect a dark set of photos. A successful first pass keeps
-  its original alignment.
-- Widefold stitched four 21-photo night captures that 0.21 couldn’t connect.
-  Check foreground joins on longer shoots, especially where branches cross
-  the sky. [Test photographs by Joachim Broser](https://github.com/joachim-broser/opencv-starry-sky-panorama-stitcher/tree/e0be6e00115e6ed17a459f74950e0df6ea88f14c)
+- In **Automatic** and **Sphere** modes, Widefold now matches star patterns when it can’t align night photos on the first pass.
 
 ## 0.21 (8 December 2026)
 
