@@ -11,12 +11,12 @@ with alignment, but the photos alone are enough to get started.
 
 ## Download and install
 
-[Download Widefold 0.21 for Mac](https://github.com/ilmojensankari/Widefold/releases/download/v0.21/Widefold-0.21.dmg).
+[Download Widefold 0.22 for Mac](https://github.com/ilmojensankari/Widefold/releases/download/v0.22/Widefold-0.22.dmg).
 Open the DMG and drag **Widefold** to **Applications**. It runs on Apple silicon
 and Intel Macs with **macOS 14 Sonoma or later**. The app and DMG are signed
 with Developer ID and notarized by Apple.
 
-The [release page](https://github.com/ilmojensankari/Widefold/releases/tag/v0.21)
+The [release page](https://github.com/ilmojensankari/Widefold/releases/tag/v0.22)
 also has the SHA-256 checksum. GitHub's automatic source archives contain the
 documentation and app icon.
 
@@ -33,6 +33,16 @@ documentation and app icon.
 4. Press **⌘E** to export. Choose **Suggested** for a size based on the
    originals, **Preview** for the displayed size, or **Custom** to enter a
    width. Keep the originals available until the export is finished.
+
+## Stitching night skies
+
+Leave **Capture** on **Automatic** when you open a set of overlapping night
+photos. If Widefold can’t connect a dark set on its first pass, it looks for
+matching patterns of stars. **Sphere** can use the same fallback. Widefold
+checks that the overlaps connect every photo before stitching.
+
+Zoom in where the sky meets trees or rooftops. If several minutes passed
+between shots, the stars can line up while the foreground still shows a seam.
 
 ## Settings templates and batch export
 
