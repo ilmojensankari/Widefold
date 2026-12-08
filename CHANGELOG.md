@@ -1,5 +1,16 @@
 # Release notes
 
+## 0.21 (8 December 2026)
+
+- Save capture, HDR, alignment and export settings with **File → Save Settings
+  Template…**. Load the same template for another panorama or a batch.
+- Use **File → Batch Export…** to export capture folders, saved projects or
+  standalone 360° stills to one output folder. Saved projects keep their
+  alignment, brush edits and framing.
+- In Terminal, use `template create` to save a `.widefoldtemplate` file and
+  `batch --template` to export several panoramas with it. Templates work in
+  both the app and Terminal. [Command-line example](README.md#batch-export-from-terminal)
+
 ## 0.19.6 (7 December 2026)
 
 First public release for Mac.

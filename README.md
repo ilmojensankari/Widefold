@@ -11,12 +11,12 @@ with alignment, but the photos alone are enough to get started.
 
 ## Download and install
 
-[Download Widefold 0.19.6 for Mac](https://github.com/ilmojensankari/Widefold/releases/download/v0.19.6/Widefold-0.19.6-universal.dmg).
+[Download Widefold 0.21 for Mac](https://github.com/ilmojensankari/Widefold/releases/download/v0.21/Widefold-0.21.dmg).
 Open the DMG and drag **Widefold** to **Applications**. It runs on Apple silicon
 and Intel Macs with **macOS 14 Sonoma or later**. The app and DMG are signed
 with Developer ID and notarized by Apple.
 
-The [release page](https://github.com/ilmojensankari/Widefold/releases/tag/v0.19.6)
+The [release page](https://github.com/ilmojensankari/Widefold/releases/tag/v0.21)
 also has the SHA-256 checksum. GitHub's automatic source archives contain the
 documentation and app icon.
 
@@ -33,6 +33,38 @@ documentation and app icon.
 4. Press **⌘E** to export. Choose **Suggested** for a size based on the
    originals, **Preview** for the displayed size, or **Custom** to enter a
    width. Keep the originals available until the export is finished.
+
+## Settings templates and batch export
+
+Choose **File → Save Settings Template…** to save your capture, HDR and
+alignment settings along with the export size and format. Load the
+`.widefoldtemplate` file with **File → Load Settings Template…**. If you have
+photos open, click **Stitch Again** to apply any changes to the stitch.
+
+For a whole shoot, choose **File → Batch Export…** (⇧⌘E). Add one folder per
+panorama, a saved `.widefold` project or a standalone 360° still. Keep the
+exposures for each HDR panorama in the same folder. Click **Load Template…**
+to use saved settings, choose an **Output Folder…** and click **Export Batch**.
+Widefold aligns each new capture separately. Saved projects keep their
+alignment, brush edits and framing.
+
+### Batch export from Terminal
+
+With Widefold installed in **Applications**, open Terminal in the folder that
+contains your captures. This example creates a template for 2048-pixel-wide
+JPEGs and uses it on two panoramas. Replace `Room 1` and `Room 2` with your
+capture folder names.
+
+```sh
+widefold="/Applications/Widefold.app/Contents/MacOS/Widefold"
+"$widefold" template create Web.widefoldtemplate --size 2048 --format jpeg
+"$widefold" batch --template Web.widefoldtemplate --output "Exports" \
+  "Room 1" "Room 2"
+```
+
+The finished panoramas go into `Exports`. You can also use a template saved in
+the app. For a longer batch, use `--files-from captures.txt` in place of the
+folder arguments. Put one capture path per line, relative to the list file.
 
 ## Cameras and HDR
 
