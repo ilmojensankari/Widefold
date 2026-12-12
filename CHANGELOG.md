@@ -1,5 +1,12 @@
 # Release notes
 
+## 0.27 (13 December 2026)
+
+- Stitch panoramas from just two overlapping photos.
+- Widefold now detects HDR brackets and asks whether to merge them.
+- Fewer kinks in window frames and railings. Moving subjects are less likely to disappear or appear twice at a seam.
+- Use **Find Connected Photos** to recover a panorama when some shots won’t align.
+
 ## 0.22 (8 December 2026)
 
 - In **Automatic** and **Sphere** modes, Widefold now matches star patterns when it can’t align night photos on the first pass.
