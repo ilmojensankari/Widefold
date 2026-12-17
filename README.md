@@ -8,24 +8,28 @@ Widefold stitches overlapping DSLR or phone photos into horizontal sweeps and fu
 
 ## Download and install
 
-[Download Widefold 0.27 for Mac](https://github.com/ilmojensankari/Widefold/releases/download/v0.27/Widefold-0.27.dmg). Open the DMG and drag **Widefold** to **Applications**. The app is signed and notarized for Apple silicon and Intel Macs running **macOS 14 Sonoma or later**.
+[Download Widefold 0.31 for Mac](https://github.com/ilmojensankari/Widefold/releases/download/v0.31/Widefold-0.31.dmg). Open the DMG and drag **Widefold** to **Applications**. The app is signed and notarized for Apple silicon and Intel Macs running **macOS 14 Sonoma or later**.
 
 ## Getting started
 
-1. Drag the photos for one panorama into the window, or press **⌘O** to open their folder. For a two-photo panorama, use the same camera, lens and zoom setting for both shots. Start with **Capture** set to **Automatic**. If you have a compatible phone sensor log, keep the original filenames and put `data.json` in the same folder.
-2. Check the preview. Use **Seam Review** to compare the photos at a join. Choose **Inspect join…** to see it at export size. For a full sphere, drag in **Explore** to look around.
-3. Set **Midpoint** to choose the center of the panorama. For a full sphere, you can also level the horizon with **Auto Straighten** or adjust **Tilt** and **Roll** yourself.
-4. Press **⌘E** to export. Choose **Suggested** for a size based on the originals, **Preview** for the displayed size, or **Custom** to enter a width. Keep the originals available until the export finishes.
+1. Drag the photos for one panorama into the window or press **⌘O** to open their folder. Start with **Capture** set to **Automatic**. For a two-photo panorama, use the same camera, lens and zoom setting for both shots.
+2. Check the preview. Use **Seam Review** to compare the photos at a join and **Inspect join…** to see it at export size. Drag in **Explore** to look around a full sphere.
+3. Set **Midpoint** to choose the center. For a full sphere, use **Auto Straighten** or adjust **Tilt** and **Roll** yourself.
+4. Press **⌘E** to export. Choose **Suggested**, **Preview** or a **Custom** width. Keep the originals available until the export finishes.
 
-If some photos won’t align, choose **Find Connected Photos** to preview which shots work together. Check the coverage and choose **Use Group** to keep that selection.
+If some photos won’t align, try **Find Connected Photos**. Check the coverage and choose **Use Group** to keep that selection.
 
-For night photos, **Automatic** and **Sphere** can match star patterns when the first pass can’t align the shots.
+For night photos, **Automatic** and **Sphere** can match star patterns. If you have a compatible phone sensor log, keep the original filenames and put `data.json` in the same folder.
 
 ## Cameras and HDR
 
-Widefold opens JPEGs and camera RAW files that macOS can develop. For a Ricoh Theta Z1 or a supported Insta360 camera, open the original still with both lens circles visible. A full-size Nikon KeyMission 360 JPEG opens directly in **Explore**.
+Widefold opens JPEGs and camera RAW files that macOS can develop. For a Ricoh THETA Z1 or a supported Insta360 camera, open the original still with both lens circles. A full-size Nikon KeyMission 360 JPEG opens directly in **Explore**.
 
-For a dual-fisheye HDR bracket, open the exposures from one viewpoint together. For a bracketed sweep, keep each view’s exposures together. With **HDR Stills** on **Automatic**, Widefold offers **Merge HDR** or **Use Separate Photos** when it detects the sequence. For batch export, set the number of exposures per view in a template or use a saved project. Export as JPEG or 16-bit TIFF, or keep the HDR range in OpenEXR or 32-bit TIFF. Gain-map JPEG export requires macOS 15 or later.
+For a **THETA Z1 HDR or Handheld HDR** shot, open the original DNG and leave **HDR Stills** on **Automatic**. The camera has already merged the exposures. You can leave the matching JPEG in the same folder.
+
+For separate HDR exposures, keep each view’s photos together. Widefold can detect brackets and offer **Merge HDR** or **Use Separate Photos**. For batch export, set the number of exposures per view in a template or use a saved project.
+
+Export as JPEG or 16-bit TIFF, or keep the full HDR range in OpenEXR or 32-bit TIFF. Gain-map JPEG export requires macOS 15 or later.
 
 For Panono UPF files, use [Panono Stitcher](https://github.com/ilmojensankari/Panono-stitcher).
 
@@ -33,7 +37,7 @@ For Panono UPF files, use [Panono Stitcher](https://github.com/ilmojensankari/Pa
 
 Use **File → Save Settings Template…** to save capture, HDR, alignment and export settings. Choose **File → Load Settings Template…** to reuse them. If photos are already open, click **Stitch Again**.
 
-Choose **File → Batch Export…** (⇧⌘E) and add one folder per panorama, saved `.widefold` projects or individual 360° stills. Keep each HDR panorama’s exposures in the same folder. Pick an output folder, use **Load Template…** if needed, then click **Export Batch**. Saved projects keep their alignment, brush edits and framing.
+Choose **File → Batch Export…** (⇧⌘E) and add one folder per panorama, saved `.widefold` projects or individual 360° stills. Pick an output folder, use **Load Template…** if needed, then click **Export Batch**. Saved projects keep their alignment, brush edits and framing.
 
 ### Batch export from Terminal
 

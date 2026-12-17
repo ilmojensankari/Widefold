@@ -1,5 +1,11 @@
 # Release notes
 
+## 0.31 (17 December 2026)
+
+- Widefold now recognizes HDR and Handheld HDR DNGs from the Ricoh THETA Z1 and keeps more detail in highlights and shadows.
+- More dual-fisheye photos stitch into full 360° panoramas.
+- Cleaner joins across wires, railings and nearby objects. Two-photo panoramas are less likely to cut off a moving subject.
+
 ## 0.27 (13 December 2026)
 
 - Stitch panoramas from just two overlapping photos.
