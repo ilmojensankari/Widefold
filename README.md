@@ -8,7 +8,7 @@ Widefold stitches overlapping DSLR or phone photos into horizontal sweeps and fu
 
 ## Download and install
 
-[Download Widefold 0.31 for Mac](https://github.com/ilmojensankari/Widefold/releases/download/v0.31/Widefold-0.31.dmg). Open the DMG and drag **Widefold** to **Applications**. The app is signed and notarized for Apple silicon and Intel Macs running **macOS 14 Sonoma or later**.
+[Download Widefold 0.31.1 for Mac](https://github.com/ilmojensankari/Widefold/releases/download/v0.31.1/Widefold-0.31.1.dmg). Open the DMG and drag **Widefold** to **Applications**. The app is signed and notarized for Apple silicon and Intel Macs running **macOS 14 Sonoma or later**.
 
 ## Getting started
 
@@ -23,7 +23,9 @@ For night photos, **Automatic** and **Sphere** can match star patterns. If you h
 
 ## Cameras and HDR
 
-Widefold opens JPEGs and camera RAW files that macOS can develop. For a Ricoh THETA Z1 or a supported Insta360 camera, open the original still with both lens circles. A full-size Nikon KeyMission 360 JPEG opens directly in **Explore**.
+Widefold opens JPEGs and camera RAW files that macOS can develop. For a Ricoh THETA Z1 or a supported Insta360 camera, open the original still with both lens circles.
+
+Open a finished 360° panorama, such as a Nikon KeyMission 360 JPEG, in **Automatic** to level or reframe it. If the file lacks full-sphere metadata, choose **Stitch Settings → Capture → Camera Panorama**.
 
 For a **THETA Z1 HDR or Handheld HDR** shot, open the original DNG and leave **HDR Stills** on **Automatic**. The camera has already merged the exposures. You can leave the matching JPEG in the same folder.
 
@@ -58,7 +60,7 @@ To support Widefold, visit [Ko-fi](https://ko-fi.com/ilmojensankari) or choose *
 
 ## Privacy and license
 
-Widefold processes your photos on your Mac. Personal use is free. Photographers and studios can sell finished panoramas and deliver them to paying clients. Bundling Widefold or its stitching engine into a commercial product requires written permission from ilmojensankari.
+Widefold processes your photos on your Mac. Personal use is free. Photographers and studios can sell finished panoramas and deliver them to paying clients. Bundling Widefold into a commercial product requires written permission from ilmojensankari.
 
 [Privacy](PRIVACY.md) · [License](LICENSE.txt) · [Third-party notices](ThirdPartyNotices.txt) · [Release notes](CHANGELOG.md)
 

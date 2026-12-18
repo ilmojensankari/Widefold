@@ -1,5 +1,12 @@
 # Release notes
 
+## 0.31.1 (18 December 2026)
+
+- **Automatic** now opens finished 360° panoramas when the metadata confirms a full sphere.
+- More consistent JPEG colours in batch exports.
+- Widefold checks each RAW exposure before merging an HDR bracket.
+- Moved projects now distinguish between photos with the same filename.
+
 ## 0.31 (17 December 2026)
 
 - Widefold now recognizes HDR and Handheld HDR DNGs from the Ricoh THETA Z1 and keeps more detail in highlights and shadows.
