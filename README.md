@@ -4,7 +4,7 @@
 
 <sub>by ilmojensankari</sub>
 
-Widefold stitches overlapping DSLR or phone photos into horizontal sweeps and full 360° panoramas on your Mac. It also opens dual-fisheye stills and merges HDR brackets.
+Widefold stitches overlapping photos into horizontal sweeps and full 360° panoramas on your Mac. You can use photos from a phone or an interchangeable-lens camera (DSLR or mirrorless). Widefold also opens dual-fisheye stills and merges HDR brackets.
 
 ## Download and install
 
