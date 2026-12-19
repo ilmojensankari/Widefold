@@ -6,6 +6,15 @@
 
 Widefold stitches overlapping photos into horizontal sweeps and full 360° panoramas on your Mac. You can use photos from a phone or an interchangeable-lens camera (DSLR or mirrorless). Widefold also opens dual-fisheye stills and merges HDR brackets.
 
+## What Widefold can do
+
+- Stitch 2 to 96 photos in one or more rows. Use JPEG, HEIC, PNG, TIFF or supported RAW files.
+- Reduce bends in window frames and help keep moving subjects from appearing twice.
+- Align nearby objects where two fisheye views overlap.
+- Compare the originals at a join. Choose **Use This Photo** and brush in the detail you want to keep.
+- Save a project to edit later or export several panoramas in one batch.
+- Frame a shot in **Explore** and save it as a flat photo with **Export This View**.
+
 ## Download and install
 
 [Download Widefold 0.31.1 for Mac](https://github.com/ilmojensankari/Widefold/releases/download/v0.31.1/Widefold-0.31.1.dmg). Open the DMG and drag **Widefold** to **Applications**. The app is signed and notarized for Apple silicon and Intel Macs running **macOS 14 Sonoma or later**.
