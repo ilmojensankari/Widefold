@@ -13,10 +13,14 @@ responsible for having the rights needed to use your source photographs.
 
 Commercial products
 
-You need prior written permission from ilmojensankari to sell or commercially
-redistribute Widefold, or to bundle or integrate the app, its stitching helper
-or any other proprietary part of Widefold into a commercial product. This
-applies even when Widefold is supplied as a free extra.
+You need prior written permission from ilmojensankari to sell or
+commercially redistribute Widefold or any of its proprietary components.
+The same permission is required to bundle the app or any of those
+components with a commercial product or to integrate them into one.
+
+These restrictions cover the stitching engine, whether supplied with the
+app or separately. They apply even if the app or component is included at
+no extra charge.
 
 Scope
 

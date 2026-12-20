@@ -72,7 +72,7 @@ To support Widefold, visit [Ko-fi](https://ko-fi.com/ilmojensankari) or choose *
 
 ## Privacy and license
 
-Widefold processes your photos on your Mac. Personal use is free. Photographers and studios can sell finished panoramas and deliver them to paying clients. Bundling Widefold into a commercial product requires written permission from ilmojensankari.
+Widefold processes your photos on your Mac. Personal use is free. Photographers and studios can sell finished panoramas and deliver them to paying clients. Bundling Widefold or any of its proprietary components with a commercial product requires prior written permission from ilmojensankari.
 
 [Privacy](PRIVACY.md) · [License](LICENSE.txt) · [Third-party notices](ThirdPartyNotices.txt) · [Release notes](CHANGELOG.md)
 
