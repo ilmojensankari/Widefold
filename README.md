@@ -8,12 +8,15 @@ Widefold stitches overlapping photos into horizontal sweeps and full 360° panor
 
 ## What Widefold can do
 
-- Stitch 2 to 96 photos in one or more rows. Use JPEG, HEIC, PNG, TIFF or supported RAW files.
-- Reduce bends in window frames and help keep moving subjects from appearing twice.
-- Align nearby objects where two fisheye views overlap.
-- Compare the originals at a join. Choose **Use This Photo** and brush in the detail you want to keep.
-- Save a project to edit later or export several panoramas in one batch.
-- Frame a shot in **Explore** and save it as a flat photo with **Export This View**.
+- Stitch 2 to 96 photos into horizontal sweeps or full 360° panoramas, including multi-row captures.
+- Work with JPEG, HEIC, PNG, TIFF and supported RAW files.
+- Automatically align and blend overlapping photos while reducing ghosting from moving subjects.
+- Stitch dual-fisheye images with improved alignment for nearby objects.
+- Merge bracketed exposures into HDR panoramas.
+- Fine-tune seams by brushing in details from your preferred source photo.
+- Adjust exposure, contrast, white balance and colour without stitching again.
+- Save projects, reuse settings and export multiple panoramas in batches.
+- Explore 360° panoramas and export individual views as regular photos.
 
 ## Download and install
 
