@@ -17,14 +17,15 @@ Widefold stitches overlapping photos into horizontal sweeps and full 360° panor
 
 ## Download and install
 
-[Download Widefold 0.31.1 for Mac](https://github.com/ilmojensankari/Widefold/releases/download/v0.31.1/Widefold-0.31.1.dmg). Open the DMG and drag **Widefold** to **Applications**. The app is signed and notarized for Apple silicon and Intel Macs running **macOS 14 Sonoma or later**.
+[Download Widefold 0.33 for Mac](https://github.com/ilmojensankari/Widefold/releases/download/v0.33/Widefold-0.33.dmg). Open the DMG and drag **Widefold** to **Applications**. The app is signed and notarized for Apple silicon and Intel Macs running **macOS 14 Sonoma or later**.
 
 ## Getting started
 
 1. Drag the photos for one panorama into the window or press **⌘O** to open their folder. Start with **Capture** set to **Automatic**. For a two-photo panorama, use the same camera, lens and zoom setting for both shots.
 2. Check the preview. Use **Seam Review** to compare the photos at a join and **Inspect join…** to see it at export size. Drag in **Explore** to look around a full sphere.
 3. Set **Midpoint** to choose the center. For a full sphere, use **Auto Straighten** or adjust **Tilt** and **Roll** yourself.
-4. Press **⌘E** to export. Choose **Suggested**, **Preview** or a **Custom** width. Keep the originals available until the export finishes.
+4. Open **Light & Colour** to adjust exposure, contrast and white balance. Try **Auto** for a starting point or click **Before** to compare with the original stitch.
+5. Press **⌘E** to export. Choose **Suggested**, **Preview** or a **Custom** width. Keep the originals available until the export finishes.
 
 If some photos won’t align, try **Find Connected Photos**. Check the coverage and choose **Use Group** to keep that selection.
 
@@ -32,7 +33,7 @@ For night photos, **Automatic** and **Sphere** can match star patterns. If you h
 
 ## Cameras and HDR
 
-Widefold opens JPEGs and camera RAW files that macOS can develop. For a Ricoh THETA Z1 or a supported Insta360 camera, open the original still with both lens circles.
+Widefold opens JPEGs and camera RAW files that macOS can develop. For a Ricoh THETA Z1, Kandao QooCam, QooCam 8K or supported Insta360 camera, open the original still with both lens circles.
 
 Open a finished 360° panorama, such as a Nikon KeyMission 360 JPEG, in **Automatic** to level or reframe it. If the file lacks full-sphere metadata, choose **Stitch Settings → Capture → Camera Panorama**.
 
@@ -40,15 +41,17 @@ For a **THETA Z1 HDR or Handheld HDR** shot, open the original DNG and leave **H
 
 For separate HDR exposures, keep each view’s photos together. Widefold can detect brackets and offer **Merge HDR** or **Use Separate Photos**. For batch export, set the number of exposures per view in a template or use a saved project.
 
-Export as JPEG or 16-bit TIFF, or keep the full HDR range in OpenEXR or 32-bit TIFF. Gain-map JPEG export requires macOS 15 or later.
+JPEG and 16-bit TIFF include your **Light & Colour** edits. OpenEXR and 32-bit TIFF preserve the full HDR range without those edits. Gain-map JPEG export requires macOS 15 or later.
 
 For Panono UPF files, use [Panono Stitcher](https://github.com/ilmojensankari/Panono-stitcher).
 
 ## Settings templates and batch export
 
-Use **File → Save Settings Template…** to save capture, HDR, alignment and export settings. Choose **File → Load Settings Template…** to reuse them. If photos are already open, click **Stitch Again**.
+Use **File → Save Settings Template…** to save capture, HDR, alignment, colour and export settings. Choose **File → Load Settings Template…** to reuse them. If photos are already open, click **Stitch Again**.
 
 Choose **File → Batch Export…** (⇧⌘E) and add one folder per panorama, saved `.widefold` projects or individual 360° stills. Pick an output folder, use **Load Template…** if needed, then click **Export Batch**. Saved projects keep their alignment, brush edits and framing.
+
+Under **Light & Colour…**, keep each project’s edits, apply the same settings to the whole batch or choose **Auto for each panorama**.
 
 ### Batch export from Terminal
 
@@ -61,7 +64,7 @@ widefold="/Applications/Widefold.app/Contents/MacOS/Widefold"
   "Room 1" "Room 2"
 ```
 
-You can also use a `.widefoldtemplate` saved in the app. For a longer batch, use `--files-from captures.txt` in place of folder names. List one capture path per line, relative to the list file.
+You can also use a `.widefoldtemplate` saved in the app. Add `--auto-light` to the batch command to adjust exposure and tone for each panorama. For a longer batch, use `--files-from captures.txt` in place of folder names. List one capture path per line, relative to the list file.
 
 ## Support development
 

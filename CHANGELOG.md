@@ -1,5 +1,12 @@
 # Release notes
 
+## 0.33 (20 December 2026)
+
+- Adjust exposure, shadows and white balance in **Light & Colour** without stitching again.
+- Apply the same adjustments to a batch or choose **Auto for each panorama**.
+- Smoother joins in HDR sweeps and faster previews for smaller sets of RAW photos.
+- **Automatic** now recognizes RAW stills from the original Kandao QooCam and the QooCam 8K.
+
 ## 0.31.1 (18 December 2026)
 
 - **Automatic** now opens finished 360° panoramas when the metadata confirms a full sphere.
