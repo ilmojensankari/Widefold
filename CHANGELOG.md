@@ -1,5 +1,13 @@
 # Release notes
 
+## 0.40 (23 December 2026)
+
+- **Find Panoramas** groups photos from a folder. Save the workspace and pick up where you left off.
+- Crop a sweep, switch projections or adjust perspective without stitching again.
+- Mask out unwanted details, recover HDR highlights and revisit earlier edits in **Edit History**.
+- Send photos from Lightroom Classic and return the panorama beside the originals with the optional plug-in. Lightroom desktop also works through **Local** folders.
+- Widefold and the Classic plug-in are available in English, Finnish and German.
+
 ## 0.33 (20 December 2026)
 
 - Adjust exposure, shadows and white balance in **Light & Colour** without stitching again.
