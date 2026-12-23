@@ -20,7 +20,7 @@ Widefold stitches overlapping photos into horizontal sweeps and full 360° panor
 
 ## Download and install
 
-[Download Widefold 0.40 for Mac](https://github.com/ilmojensankari/Widefold/releases/download/v0.40/Widefold-0.40.dmg) · [Optional Lightroom Classic plug-in](https://github.com/ilmojensankari/Widefold/releases/download/v0.40/Widefold-0.40-Lightroom-Classic.zip)
+[Download Widefold 0.40.1 for Mac](https://github.com/ilmojensankari/Widefold/releases/download/v0.40.1/Widefold-0.40.1.dmg) · [Optional Lightroom Classic plug-in](https://github.com/ilmojensankari/Widefold/releases/download/v0.40.1/Widefold-0.40-Lightroom-Classic.zip)
 
 Open the DMG and drag **Widefold** to **Applications**. The app is signed and notarized for Apple silicon and Intel Macs running **macOS 14 Sonoma or later**.
 
@@ -51,6 +51,8 @@ JPEG and 16-bit TIFF include your **Light & Colour** edits. OpenEXR and 32-bit T
 For Panono UPF files, use [Panono Stitcher](https://github.com/ilmojensankari/Panono-stitcher).
 
 ## Lightroom Classic
+
+If you installed the plug-in with Widefold 0.40, you can keep using it.
 
 1. In Widefold, choose **File → Lightroom → Install Classic Plug-in…** and select the downloaded ZIP or the extracted `Widefold.lrplugin`.
 2. Click **Show in Finder**. In Classic, choose **File → Plug-in Manager → Add** and select the copy Widefold just installed.

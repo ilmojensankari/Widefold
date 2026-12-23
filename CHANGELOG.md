@@ -1,5 +1,10 @@
 # Release notes
 
+## 0.40.1 (23 December 2026)
+
+- Added safeguards for original photos when saving projects and workspaces.
+- Widefold checks the crop and rebuilds the preview from the saved alignment when you reopen a project.
+
 ## 0.40 (23 December 2026)
 
 - **Find Panoramas** groups photos from a folder. Save the workspace and pick up where you left off.
