@@ -1,5 +1,12 @@
 # Release notes
 
+## 0.41 (29 December 2026)
+
+- Batch Export and the command line now detect and merge bracketed exposures automatically.
+- Fewer dark outlines around moving subjects in HDR panoramas.
+- More reliable alignment in telephoto sweeps and more even colour and brightness across joins.
+- Use **Save Portable Copy** to share an editable project with all its photos.
+
 ## 0.40.1 (23 December 2026)
 
 - Added safeguards for original photos when saving projects and workspaces.

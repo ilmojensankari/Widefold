@@ -20,7 +20,7 @@ Widefold stitches overlapping photos into horizontal sweeps and full 360° panor
 
 ## Download and install
 
-[Download Widefold 0.40.1 for Mac](https://github.com/ilmojensankari/Widefold/releases/download/v0.40.1/Widefold-0.40.1.dmg) · [Optional Lightroom Classic plug-in](https://github.com/ilmojensankari/Widefold/releases/download/v0.40.1/Widefold-0.40-Lightroom-Classic.zip)
+[Download Widefold 0.41 for Mac](https://github.com/ilmojensankari/Widefold/releases/download/v0.41/Widefold-0.41.dmg) · [Optional Lightroom Classic plug-in](https://github.com/ilmojensankari/Widefold/releases/download/v0.41/Widefold-0.40-Lightroom-Classic.zip)
 
 Open the DMG and drag **Widefold** to **Applications**. The app is signed and notarized for Apple silicon and Intel Macs running **macOS 14 Sonoma or later**.
 
@@ -34,6 +34,8 @@ Choose English, Finnish or German in **Widefold → Settings → Language**, the
 4. Open **Adjust → Light & Colour**. Try **Auto** for a starting point. Click the clock to revisit an edit.
 5. Press **⌘E** to export at **Suggested**, **Preview** or a **Custom** width. Keep the originals available.
 
+To share an editable panorama, choose **File → Save Portable Copy…**. Widefold leaves local folder paths out of the project. The copy includes all the photos and their metadata, so check for location information before sharing.
+
 For several panoramas, choose **File → Find Panoramas…** (⌥⌘O). Review the groups and check **Unassigned**. Use **Save Workspace** to pick up where you left off.
 
 If alignment fails, try **Find Connected Photos** and **Use Group**. For night skies, **Automatic** and **Sphere** can match star patterns. For phone sensor logs, keep the original filenames and put `data.json` in the same folder.
@@ -44,7 +46,9 @@ For Ricoh THETA Z1, Kandao QooCam, QooCam 8K and supported Insta360 cameras, ope
 
 Open finished spheres such as Nikon KeyMission 360 JPEGs in **Automatic**. If full-sphere metadata is missing, choose **Stitch Settings → Capture → Camera Panorama**.
 
-For **THETA Z1 HDR or Handheld HDR**, open the DNG and leave **HDR Stills** on **Automatic**. For separate exposures, keep each view’s photos together and choose **Merge HDR**. In batches, set the bracket size in a template or use a saved project.
+For **THETA Z1 HDR or Handheld HDR**, open the DNG and leave **HDR Stills** on **Automatic**.
+
+For bracketed photos, keep each view’s exposures together in the same order. With **HDR Stills** set to **Automatic**, Widefold asks before merging. **Batch Export** and the command line merge detected brackets automatically. Choose **Off** or use `--hdr off` to keep the exposures separate.
 
 JPEG and 16-bit TIFF include your **Light & Colour** edits. OpenEXR and 32-bit TIFF preserve the full HDR range without those edits. Gain-map JPEG requires macOS 15 or later.
 
@@ -52,7 +56,7 @@ For Panono UPF files, use [Panono Stitcher](https://github.com/ilmojensankari/Pa
 
 ## Lightroom Classic
 
-If you installed the plug-in with Widefold 0.40, you can keep using it.
+The plug-in is unchanged since Widefold 0.40. If it’s already installed, you can skip to step 3.
 
 1. In Widefold, choose **File → Lightroom → Install Classic Plug-in…** and select the downloaded ZIP or the extracted `Widefold.lrplugin`.
 2. Click **Show in Finder**. In Classic, choose **File → Plug-in Manager → Add** and select the copy Widefold just installed.
