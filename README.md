@@ -4,7 +4,7 @@
 
 <sub>by ilmojensankari</sub>
 
-Widefold stitches overlapping photos into horizontal sweeps and full 360° panoramas on your Mac. You can use photos from a phone or an interchangeable-lens camera (DSLR or mirrorless).
+Widefold is a free Mac app that stitches overlapping photos into horizontal sweeps and full 360° panoramas. You can use photos from a phone or an interchangeable-lens camera (DSLR or mirrorless). Widefold can also stitch a full sphere from a single dual-fisheye photo taken with a Ricoh THETA Z1 or a supported Insta360 camera.
 
 ## What Widefold can do
 
